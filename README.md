@@ -1,4 +1,4 @@
-### Hi there! <img src="https://github.com/user-attachments/assets/22688323-ea3d-406b-8b3e-963af4cba2a1" />
+### Hi there! <img src="https://github.com/user-attachments/assets/22688323-ea3d-406b-8b3e-963af4cba2a1" width="25" />
 
 I'm [**Haziel**](https://hazielgmz.vercel.app/), a Computer Systems Engineering student at the Universidad Autónoma de Tamaulipas, currently in my 8th semester.
 
